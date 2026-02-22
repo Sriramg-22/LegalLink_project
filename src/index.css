@@ -1,0 +1,318 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FONT */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fb;
+}
+/* FIX ICON POSITION */
+.input-group-custom {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 12px 12px 12px 40px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.input-group-custom input,
+.input-group-custom textarea {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+/* ICON */
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: #999;
+}
+
+/* TEXTAREA FIX */
+.input-group-custom.textarea {
+  align-items: flex-start;
+}
+
+.input-group-custom.textarea .input-icon {
+  top: 15px;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+  background: linear-gradient(90deg, #1877f2, #1e40af);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  opacity: 0.9;
+}
+
+/* INFO CARD */
+.info-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+}
+
+.info-card svg {
+  color: #1877f2;
+  margin-bottom: 10px;
+}
+/* ---------------- LAWYERS ---------------- */
+
+/* CARD */
+.lawyer-card {
+  border-radius: 20px;
+  overflow: hidden;
+  background: white;
+  transition: 0.3s;
+  position: relative;
+  border: 1px solid #eee;
+}
+
+/* HOVER EFFECT */
+.lawyer-card:hover {
+  transform: translateY(-10px);
+  border: 2px solid #1877f2;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* IMAGE CONTAINER */
+.lawyer-img {
+  height: 240px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* IMAGE */
+.lawyer-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* ZOOM EFFECT */
+.lawyer-card:hover .lawyer-img img {
+  transform: scale(1.05);
+}
+
+/* RATING BADGE */
+.rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* BODY */
+.lawyer-body {
+  padding: 18px;
+}
+
+/* NAME */
+.lawyer-body h5 {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/* SPECIALIZATION */
+.specialization {
+  color: #1877f2;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* INFO TEXT */
+.lawyer-info p {
+  font-size: 13px;
+  margin: 6px 0;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* BUTTON */
+.lawyer-btn {
+  margin-top: 12px;
+  width: 100%;
+  border-radius: 8px;
+  padding: 10px;
+  border: none;
+  background: linear-gradient(90deg, #1877f2, #1e40af);
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.lawyer-btn:hover {
+  opacity: 0.9;
+}
+/* SECTION BACKGROUND */
+.practice-section {
+  background: #f5f7fb;
+}
+
+/* CARD DESIGN */
+.practice-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid #eee;
+  height: 100%;
+}
+
+/* HOVER EFFECT */
+.practice-card:hover {
+  transform: translateY(-8px);
+  border: 2px solid #1877f2;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* ICON BOX */
+.icon-box {
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #1877f2, #1e40af);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* TEXT */
+.practice-card h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.practice-card p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+/* ---------------- HERO ---------------- */
+.hero-section {
+  height: 100vh;
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 50, 0.75),
+    rgba(0, 0, 0, 0.65)
+  );
+}
+
+/* CONTENT */
+.hero-content {
+  position: relative;
+  color: white;
+  text-align: center;
+  z-index: 2;
+  max-width: 800px;
+}
+
+/* BADGE */
+.badge-ai {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  padding: 6px 15px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* TITLE */
+.hero-title {
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.hero-title span {
+  color: #1877f2;
+}
+
+/* SUBTITLE */
+.hero-sub {
+  margin-top: 15px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  margin-top: 25px;
+}
+
+.hero-buttons .btn {
+  padding: 10px 20px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+/* STATS */
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 50px;
+  color: white;
+}
+
+.hero-stats h3 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.hero-stats p {
+  margin: 0;
+  opacity: 0.8;
+}
+.navbar {
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(10px);
+  height: 80px;
+}
